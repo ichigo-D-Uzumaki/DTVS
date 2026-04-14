@@ -3,7 +3,7 @@
     {
       "id": 1,
       "username": "admin",
-      "password": "123"
+      "password": "pbkdf2:117ae9c5aaed07ecfe50f4038285ed4947a210e82847eafcb0890b4aacede948:aacd9939dffbd5859fe630f9c8e5b95a295cceb7f1eb67a7660680a832778d773f2af2ec8f55cf3afdb60949649e49c21b4704a3002d329844da15c636752efb"
       "role": "superadmin",
       "permissions": {
         "canAdd": true,
